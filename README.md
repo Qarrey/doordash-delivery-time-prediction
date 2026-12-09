@@ -6,7 +6,8 @@ This project uses historical order data from DoorDash to predict the total deliv
 ## 📊 The Data
 - Dataset: ~197,000 historical orders.
 - Features: Order details (items, subtotal, store category), driver availability (onshift, busy), and GPS estimated driving duration.
-- Target Variable: total delivery durationtime (calculated from order creation to delivery time in seconds).
+- Target Variable: total_delivery_duration
+-  (calculated from order creation to delivery time in seconds).
 
 ## 🛠️ Methodology
 1. Data Cleaning:Converted text timestamps to datetime objects. Removed extreme outliers (kept only deliveries between 10 minutes and 2 hours).
@@ -23,5 +24,5 @@ Based on the Random Forest model, the top 3 factors driving delivery time are:
 2. Subtotal: (Larger, more expensive orders usually mean more food to cook).
 3. Total Outstanding Orders: (System backlog heavily delays deliveries).
 
-#Raw data can  be found here https://www.kaggle.com/datasets/dharun4772/doordash-eta-prediction
+###Raw data can  be found here https://www.kaggle.com/datasets/dharun4772/doordash-eta-prediction
 
