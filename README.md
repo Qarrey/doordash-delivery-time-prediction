@@ -20,5 +20,7 @@ This project uses historical order data from DoorDash to predict the total deliv
 ## 💡 Key Business Insights (Feature Importance)
 Based on the Random Forest model, the top 3 factors driving delivery time are:
 1. Estimated Driving Duration:(Physical distance is the biggest factor).
-2. Subtotal: (Larger, more expensive orders usually mean more food to cook).
-3. Total Outstanding Orders: (System backlog heavily delays deliveries).
+
+#Raw data can  be found here https://www.kaggle.com/datasets/dharun4772/doordash-eta-prediction
+3. Subtotal: (Larger, more expensive orders usually mean more food to cook).
+4. Total Outstanding Orders: (System backlog heavily delays deliveries).
